@@ -72,40 +72,85 @@ Magnific is a Spanish AI image enhancement startup, founded in 2023 by Javi Lope
 
 Everything profiled for Magnific is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/magnific-ai/](https://apis.io/providers/magnific-ai/)** — or go straight to one of the APIs or properties below.
 
+### APIs (11)
+
+- [Magnific Analytics API](https://apis.io/apis/magnific-ai/magnific-ai-analytics-api/) — Credit usage and project budgets.
+- [Magnific API keys API](https://apis.io/apis/magnific-ai/magnific-ai-api-keys-api/) — API keys of your team.
+- [Magnific Audit logs API](https://apis.io/apis/magnific-ai/magnific-ai-audit-logs-api/) — Audit-log events and reports.
+- [Magnific Budgets API](https://apis.io/apis/magnific-ai/magnific-ai-budgets-api/) — Credit limits and the total budget.
+- [Magnific Groups API](https://apis.io/apis/magnific-ai/magnific-ai-groups-api/) — Groups of your team.
+- [Magnific Icons API](https://apis.io/apis/magnific-ai/magnific-ai-icons-api/) — The Icons API from Magnific, for icons.
+- [Magnific Members API](https://apis.io/apis/magnific-ai/magnific-ai-members-api/) — Members and invitations of your team.
+- [Magnific Permissions API](https://apis.io/apis/magnific-ai/magnific-ai-permissions-api/) — Tool permissions of the organization, groups and members.
+- [Magnific Resources API](https://apis.io/apis/magnific-ai/magnific-ai-resources-api/) — The Resources API from Magnific, for resources.
+- [Magnific Stock audio API](https://apis.io/apis/magnific-ai/magnific-ai-stock-audio-api/) — The Stock audio API from Magnific, for stock audio.
+- [Magnific Videos API](https://apis.io/apis/magnific-ai/magnific-ai-videos-api/) — Generate and edit videos. Add `?dry_run=true` to get the price of a request first.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Magnific Ai Webhooks](https://apis.io/asyncapis/magnific-ai/magnific-ai-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Magnific Agentic Access](https://apis.io/agentic-access/magnific-ai/magnific-ai-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Magnific Ai Context](https://apis.io/jsonld/magnific-ai/magnific-ai-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Magnific API Rules](https://apis.io/rules/magnific-ai/magnific-ai-rules/)
+
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Magnific Ai Domain Security](https://apis.io/security/magnific-ai/magnific-ai-domain-security/)
+- [Magnific Authentication](https://apis.io/security/magnific-ai/magnific-ai-authentication/)
+- [Magnific Domain Security](https://apis.io/security/magnific-ai/magnific-ai-domain-security/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Magnific Rate Limits](https://apis.io/rate-limits/magnific-ai/magnific-ai-rate-limits/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://magnific.ai)
+- [Documentation](https://docs.freepik.com/)
+- [Getting started](https://docs.magnific.com/quickstart)
+- [API reference](https://docs.magnific.com/introduction)
 - [Pricing](https://magnific.ai/pricing)
 - [Support](https://help.magnific.ai)
-- [Blog](https://magnific.ai/blog)
-- [Terms of service](https://magnific.ai/terms)
-- [Privacy policy](https://magnific.ai/privacy)
 - [GitHub](https://github.com/magnific-ai)
 
 ## API Evangelist rating
 
-**Kin Score 7.2** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 7.1** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 48.2 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 2.6 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 2.4 |
-| Access clarity | 17.1 |
+| Access clarity | 19.1 |
 
 **Agent readiness 0.0** — human-only
 
@@ -130,8 +175,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 5.5** — AI & Biometrics
+**Regulatory alignment 0.0** — AI & Biometrics
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/magnific-ai/](https://apis.io/providers/magnific-ai/).
 
