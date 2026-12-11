@@ -72,7 +72,7 @@ Magnific is a Spanish AI image enhancement startup, founded in 2023 by Javi Lope
 
 Everything profiled for Magnific is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/magnific-ai/](https://apis.io/providers/magnific-ai/)** — or go straight to one of the APIs or properties below.
 
-### APIs (11)
+### APIs (78)
 
 - [Magnific Analytics API](https://apis.io/apis/magnific-ai/magnific-ai-analytics-api/) — Credit usage and project budgets.
 - [Magnific API keys API](https://apis.io/apis/magnific-ai/magnific-ai-api-keys-api/) — API keys of your team.
@@ -85,6 +85,73 @@ Everything profiled for Magnific is published on APIs.io rather than in this rep
 - [Magnific Resources API](https://apis.io/apis/magnific-ai/magnific-ai-resources-api/) — The Resources API from Magnific, for resources.
 - [Magnific Stock audio API](https://apis.io/apis/magnific-ai/magnific-ai-stock-audio-api/) — The Stock audio API from Magnific, for stock audio.
 - [Magnific Videos API](https://apis.io/apis/magnific-ai/magnific-ai-videos-api/) — Generate and edit videos. Add `?dry_run=true` to get the price of a request first.
+- [Magnific Advanced Custom Elements API](https://apis.io/apis/magnific-ai/magnific-ai-advanced-custom-elements-api/) — The advanced-custom-elements API from Magnific, for advanced-custom-elements.
+- [Magnific Audio Isolation API](https://apis.io/apis/magnific-ai/magnific-ai-audio-isolation-api/) — The audio-isolation API from Magnific, for audio-isolation.
+- [Magnific Background Tasks API](https://apis.io/apis/magnific-ai/magnific-ai-background-tasks-api/) — The background_tasks API from Magnific, for background_tasks.
+- [Magnific Classifier API](https://apis.io/apis/magnific-ai/magnific-ai-classifier-api/) — The classifier API from Magnific, for classifier.
+- [Magnific Cloned Voices API](https://apis.io/apis/magnific-ai/magnific-ai-cloned-voices-api/) — The cloned-voices API from Magnific, for cloned-voices.
+- [Magnific Creations API](https://apis.io/apis/magnific-ai/magnific-ai-creations-api/) — The Creations API from Magnific, for creations.
+- [Magnific Flows API](https://apis.io/apis/magnific-ai/magnific-ai-flows-api/) — The flows API from Magnific, for flows.
+- [Magnific Ideogram Image Edit API](https://apis.io/apis/magnific-ai/magnific-ai-ideogram-image-edit-api/) — The ideogram-image-edit API from Magnific, for ideogram-image-edit.
+- [Magnific Image Change Camera API](https://apis.io/apis/magnific-ai/magnific-ai-image-change-camera-api/) — The image-change-camera API from Magnific, for image-change-camera.
+- [Magnific Image Expand API](https://apis.io/apis/magnific-ai/magnific-ai-image-expand-api/) — The image-expand API from Magnific, for image-expand.
+- [Magnific Image Relight API](https://apis.io/apis/magnific-ai/magnific-ai-image-relight-api/) — The image-relight API from Magnific, for image-relight.
+- [Magnific Image Style Transfer API](https://apis.io/apis/magnific-ai/magnific-ai-image-style-transfer-api/) — The image-style-transfer API from Magnific, for image-style-transfer.
+- [Magnific Image To Prompt API](https://apis.io/apis/magnific-ai/magnific-ai-image-to-prompt-api/) — The image-to-prompt API from Magnific, for image-to-prompt.
+- [Magnific Image To Video API](https://apis.io/apis/magnific-ai/magnific-ai-image-to-video-api/) — The image-to-video API from Magnific, for image-to-video.
+- [Magnific Image Upscaler API](https://apis.io/apis/magnific-ai/magnific-ai-image-upscaler-api/) — The image-upscaler API from Magnific, for image-upscaler.
+- [Magnific Improve Prompt API](https://apis.io/apis/magnific-ai/magnific-ai-improve-prompt-api/) — The improve-prompt API from Magnific, for improve-prompt.
+- [Magnific Kling 4k I2v API](https://apis.io/apis/magnific-ai/magnific-ai-kling-4k-i2v-api/) — The kling-4k-i2v API from Magnific, for kling-4k-i2v.
+- [Magnific Kling 4k T2v API](https://apis.io/apis/magnific-ai/magnific-ai-kling-4k-t2v-api/) — The kling-4k-t2v API from Magnific, for kling-4k-t2v.
+- [Magnific Kling O1 API](https://apis.io/apis/magnific-ai/magnific-ai-kling-o1-api/) — The kling-o1 API from Magnific, for kling-o1.
+- [Magnific Kling O1 Pro API](https://apis.io/apis/magnific-ai/magnific-ai-kling-o1-pro-api/) — The kling-o1-pro API from Magnific, for kling-o1-pro.
+- [Magnific Kling O1 Pro Video Reference API](https://apis.io/apis/magnific-ai/magnific-ai-kling-o1-pro-video-reference-api/) — The kling-o1-pro-video-reference API from Magnific, for kling-o1-pro-video-reference.
+- [Magnific Kling O1 Std API](https://apis.io/apis/magnific-ai/magnific-ai-kling-o1-std-api/) — The kling-o1-std API from Magnific, for kling-o1-std.
+- [Magnific Kling O1 Std Video Reference API](https://apis.io/apis/magnific-ai/magnific-ai-kling-o1-std-video-reference-api/) — The kling-o1-std-video-reference API from Magnific, for kling-o1-std-video-reference.
+- [Magnific Kling V2 6 API](https://apis.io/apis/magnific-ai/magnific-ai-kling-v2-6-api/) — The kling-v2-6 API from Magnific, for kling-v2-6.
+- [Magnific Kling V2 6 Motion Control Pro API](https://apis.io/apis/magnific-ai/magnific-ai-kling-v2-6-motion-control-pro-api/) — The kling-v2-6-motion-control-pro API from Magnific, for kling-v2-6-motion-control-pro.
+- [Magnific Kling V2 6 Motion Control Std API](https://apis.io/apis/magnific-ai/magnific-ai-kling-v2-6-motion-control-std-api/) — The kling-v2-6-motion-control-std API from Magnific, for kling-v2-6-motion-control-std.
+- [Magnific Kling V2 6 Pro API](https://apis.io/apis/magnific-ai/magnific-ai-kling-v2-6-pro-api/) — The kling-v2-6-pro API from Magnific, for kling-v2-6-pro.
+- [Magnific Kling V3 API](https://apis.io/apis/magnific-ai/magnific-ai-kling-v3-api/) — The kling-v3 API from Magnific, for kling-v3.
+- [Magnific Kling V3 Motion Control Pro API](https://apis.io/apis/magnific-ai/magnific-ai-kling-v3-motion-control-pro-api/) — The kling-v3-motion-control-pro API from Magnific, for kling-v3-motion-control-pro.
+- [Magnific Kling V3 Motion Control Std API](https://apis.io/apis/magnific-ai/magnific-ai-kling-v3-motion-control-std-api/) — The kling-v3-motion-control-std API from Magnific, for kling-v3-motion-control-std.
+- [Magnific Kling V3 Omni 4k API](https://apis.io/apis/magnific-ai/magnific-ai-kling-v3-omni-4k-api/) — The kling-v3-omni-4k API from Magnific, for kling-v3-omni-4k.
+- [Magnific Kling V3 Omni API](https://apis.io/apis/magnific-ai/magnific-ai-kling-v3-omni-api/) — The kling-v3-omni API from Magnific, for kling-v3-omni.
+- [Magnific Kling V3 Omni Pro API](https://apis.io/apis/magnific-ai/magnific-ai-kling-v3-omni-pro-api/) — The kling-v3-omni-pro API from Magnific, for kling-v3-omni-pro.
+- [Magnific Kling V3 Omni Pro R2v API](https://apis.io/apis/magnific-ai/magnific-ai-kling-v3-omni-pro-r2v-api/) — The kling-v3-omni-pro-r2v API from Magnific, for kling-v3-omni-pro-r2v.
+- [Magnific Kling V3 Omni R2v API](https://apis.io/apis/magnific-ai/magnific-ai-kling-v3-omni-r2v-api/) — The kling-v3-omni-r2v API from Magnific, for kling-v3-omni-r2v.
+- [Magnific Kling V3 Omni Std API](https://apis.io/apis/magnific-ai/magnific-ai-kling-v3-omni-std-api/) — The kling-v3-omni-std API from Magnific, for kling-v3-omni-std.
+- [Magnific Kling V3 Omni Std R2v API](https://apis.io/apis/magnific-ai/magnific-ai-kling-v3-omni-std-r2v-api/) — The kling-v3-omni-std-r2v API from Magnific, for kling-v3-omni-std-r2v.
+- [Magnific Kling V3 Pro API](https://apis.io/apis/magnific-ai/magnific-ai-kling-v3-pro-api/) — The kling-v3-pro API from Magnific, for kling-v3-pro.
+- [Magnific Kling V3 Std API](https://apis.io/apis/magnific-ai/magnific-ai-kling-v3-std-api/) — The kling-v3-std API from Magnific, for kling-v3-std.
+- [Magnific Kling V3 Turbo I2v 1080p API](https://apis.io/apis/magnific-ai/magnific-ai-kling-v3-turbo-i2v-1080p-api/) — The kling-v3-turbo-i2v-1080p API from Magnific, for kling-v3-turbo-i2v-1080p.
+- [Magnific Kling V3 Turbo I2v 720p API](https://apis.io/apis/magnific-ai/magnific-ai-kling-v3-turbo-i2v-720p-api/) — The kling-v3-turbo-i2v-720p API from Magnific, for kling-v3-turbo-i2v-720p.
+- [Magnific Kling V3 Turbo I2v API](https://apis.io/apis/magnific-ai/magnific-ai-kling-v3-turbo-i2v-api/) — The kling-v3-turbo-i2v API from Magnific, for kling-v3-turbo-i2v.
+- [Magnific Kling V3 Turbo T2v 1080p API](https://apis.io/apis/magnific-ai/magnific-ai-kling-v3-turbo-t2v-1080p-api/) — The kling-v3-turbo-t2v-1080p API from Magnific, for kling-v3-turbo-t2v-1080p.
+- [Magnific Kling V3 Turbo T2v 720p API](https://apis.io/apis/magnific-ai/magnific-ai-kling-v3-turbo-t2v-720p-api/) — The kling-v3-turbo-t2v-720p API from Magnific, for kling-v3-turbo-t2v-720p.
+- [Magnific Kling V3 Turbo T2v API](https://apis.io/apis/magnific-ai/magnific-ai-kling-v3-turbo-t2v-api/) — The kling-v3-turbo-t2v API from Magnific, for kling-v3-turbo-t2v.
+- [Magnific Lip Sync API](https://apis.io/apis/magnific-ai/magnific-ai-lip-sync-api/) — The lip-sync API from Magnific, for lip-sync.
+- [Magnific Loras API](https://apis.io/apis/magnific-ai/magnific-ai-loras-api/) — The loras API from Magnific, for loras.
+- [Magnific Music API](https://apis.io/apis/magnific-ai/magnific-ai-music-api/) — The Music API from Magnific, for music.
+- [Magnific Music Generation API](https://apis.io/apis/magnific-ai/magnific-ai-music-generation-api/) — The music-generation API from Magnific, for music-generation.
+- [Magnific Mystic API](https://apis.io/apis/magnific-ai/magnific-ai-mystic-api/) — The mystic API from Magnific, for mystic.
+- [Magnific Reference To Video API](https://apis.io/apis/magnific-ai/magnific-ai-reference-to-video-api/) — The reference-to-video API from Magnific, for reference-to-video.
+- [Magnific Reimagine Flux API](https://apis.io/apis/magnific-ai/magnific-ai-reimagine-flux-api/) — The reimagine-flux API from Magnific, for reimagine-flux.
+- [Magnific Remove Background API](https://apis.io/apis/magnific-ai/magnific-ai-remove-background-api/) — The remove-background API from Magnific, for remove-background.
+- [Magnific Skin Enhancer API](https://apis.io/apis/magnific-ai/magnific-ai-skin-enhancer-api/) — The skin-enhancer API from Magnific, for skin-enhancer.
+- [Magnific Sound Effects API](https://apis.io/apis/magnific-ai/magnific-ai-sound-effects-api/) — The Sound Effects API from Magnific, for sound effects.
+- [Magnific Text to icon API](https://apis.io/apis/magnific-ai/magnific-ai-text-to-icon-api/) — The Text to icon API from Magnific, for text to icon.
+- [Magnific Text To Image API](https://apis.io/apis/magnific-ai/magnific-ai-text-to-image-api/) — The text-to-image API from Magnific, for text-to-image.
+- [Magnific Text To Video API](https://apis.io/apis/magnific-ai/magnific-ai-text-to-video-api/) — The text-to-video API from Magnific, for text-to-video.
+- [Magnific Uploads API](https://apis.io/apis/magnific-ai/magnific-ai-uploads-api/) — The uploads API from Magnific, for uploads.
+- [Magnific Upscaler Precision API](https://apis.io/apis/magnific-ai/magnific-ai-upscaler-precision-api/) — The upscaler-precision API from Magnific, for upscaler-precision.
+- [Magnific Video API](https://apis.io/apis/magnific-ai/magnific-ai-video-api/) — The video API from Magnific, for video.
+- [Magnific Video Depth API](https://apis.io/apis/magnific-ai/magnific-ai-video-depth-api/) — The video-depth API from Magnific, for video-depth.
+- [Magnific Video Edit API](https://apis.io/apis/magnific-ai/magnific-ai-video-edit-api/) — The video-edit API from Magnific, for video-edit.
+- [Magnific Video Upscaler API](https://apis.io/apis/magnific-ai/magnific-ai-video-upscaler-api/) — The video-upscaler API from Magnific, for video-upscaler.
+- [Magnific Video Upscaler Precision API](https://apis.io/apis/magnific-ai/magnific-ai-video-upscaler-precision-api/) — The video-upscaler-precision API from Magnific, for video-upscaler-precision.
+- [Magnific Video Upscaler Topaz API](https://apis.io/apis/magnific-ai/magnific-ai-video-upscaler-topaz-api/) — The video-upscaler-topaz API from Magnific, for video-upscaler-topaz.
+- [Magnific Voiceover API](https://apis.io/apis/magnific-ai/magnific-ai-voiceover-api/) — The voiceover API from Magnific, for voiceover.
 
 ### Published properties
 
@@ -101,6 +168,37 @@ Event-driven and webhook contracts.
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Magnific Agentic Access](https://apis.io/agentic-access/magnific-ai/magnific-ai-agentic-access/)
+
+#### JSON Schema (42)
+
+The data models the API reads and writes.
+
+- [AudioDownload](https://apis.io/schemas/magnific-ai/magnific-ai-audio-download/)
+- [AudioListMeta](https://apis.io/schemas/magnific-ai/magnific-ai-audio-list-meta/)
+- [AudioMusicTrack](https://apis.io/schemas/magnific-ai/magnific-ai-audio-music-track/)
+- [AudioSoundEffect](https://apis.io/schemas/magnific-ai/magnific-ai-audio-sound-effect/)
+- [StockV2Meta](https://apis.io/schemas/magnific-ai/magnific-ai-stock-v2-meta/)
+- [Stockdata_icon_download_data](https://apis.io/schemas/magnific-ai/magnific-ai-stockdata-icon-download-data/)
+- [Stockdetail_b2b](https://apis.io/schemas/magnific-ai/magnific-ai-stockdetail-b2b/)
+- [Stockdownload](https://apis.io/schemas/magnific-ai/magnific-ai-stockdownload/)
+- [Stockdownload_b2b](https://apis.io/schemas/magnific-ai/magnific-ai-stockdownload-b2b/)
+- [Stockdownload_resource_by_id_200_response_data](https://apis.io/schemas/magnific-ai/magnific-ai-stockdownload-resource-by-id-200-response-data/)
+- [Stockexpanded_icon](https://apis.io/schemas/magnific-ai/magnific-ai-stockexpanded-icon/)
+- [Stockget_resource_detail_by_id_200_response_data](https://apis.io/schemas/magnific-ai/magnific-ai-stockget-resource-detail-by-id-200-response-data/)
+- [Stockicon_b2b](https://apis.io/schemas/magnific-ai/magnific-ai-stockicon-b2b/)
+- [Stocksearch_item](https://apis.io/schemas/magnific-ai/magnific-ai-stocksearch-item/)
+- [Stocksearch_resources_200_response_data_inner](https://apis.io/schemas/magnific-ai/magnific-ai-stocksearch-resources-200-response-data-inner/)
+- [Teampermissions_patch](https://apis.io/schemas/magnific-ai/magnific-ai-teampermissions-patch/)
+- [Teamteam_api_keys_credit_limit_set_200_response](https://apis.io/schemas/magnific-ai/magnific-ai-teamteam-api-keys-credit-limit-set-200-response/)
+- [Teamteam_api_keys_list_200_response](https://apis.io/schemas/magnific-ai/magnific-ai-teamteam-api-keys-list-200-response/)
+- [Teamteam_audit_log_events_list_200_response](https://apis.io/schemas/magnific-ai/magnific-ai-teamteam-audit-log-events-list-200-response/)
+- [Teamteam_audit_log_export_create_200_response](https://apis.io/schemas/magnific-ai/magnific-ai-teamteam-audit-log-export-create-200-response/)
+- [Teamteam_audit_log_export_create_request](https://apis.io/schemas/magnific-ai/magnific-ai-teamteam-audit-log-export-create-request/)
+- [Teamteam_audit_log_report_download_url_get_200_response](https://apis.io/schemas/magnific-ai/magnific-ai-teamteam-audit-log-report-download-url-get-200-response/)
+- [Teamteam_audit_log_reports_list_200_response](https://apis.io/schemas/magnific-ai/magnific-ai-teamteam-audit-log-reports-list-200-response/)
+- [Teamteam_budget_get_200_response](https://apis.io/schemas/magnific-ai/magnific-ai-teamteam-budget-get-200-response/)
+- [Teamteam_credit_usage_get_200_response](https://apis.io/schemas/magnific-ai/magnific-ai-teamteam-credit-usage-get-200-response/)
+- …and 17 more published on APIs.io
 
 #### JSON-LD (1)
 
